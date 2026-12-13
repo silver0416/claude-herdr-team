@@ -1,0 +1,8 @@
+{
+  "name": "herdr-team",
+  "version": "0.1.0",
+  "description": "在 herdr 內自動分工：Claude 當主管，把工作分給同一個工作區的 claude、codex、agy；沒有隊友就自己開三個視窗",
+  "author": {
+    "name": "silver0416"
+  }
+}

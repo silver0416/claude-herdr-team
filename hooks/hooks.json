@@ -1,0 +1,16 @@
+{
+  "description": "Session 開始時，如果跑在 herdr 內（有 HC_TERMINAL_ID），在 context 加一段提示，要 Claude 用 herdr-team skill 分工。不在 herdr 內時什麼都不輸出。",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/skills/herdr-team/scripts/team.mjs\" hook",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

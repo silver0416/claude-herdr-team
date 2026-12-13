@@ -1,0 +1,12 @@
+{
+  "name": "claude-herdr-team",
+  "owner": {
+    "name": "silver0416"
+  },
+  "plugins": [
+    {
+      "name": "herdr-team",
+      "source": "./"
+    }
+  ]
+}
